@@ -84,7 +84,12 @@ function buildMessage() {
     `Date: ${formatDate(f.date.value)} at ${f.time.value}`,
   ];
   if (isReturn) lines.push(`Return: ${formatDate(f.returnDate.value)} at ${f.returnTime.value}`);
-  lines.push(`Passengers: ${f.passengers.value}`, `Large suitcases: ${f.cases.value}`);
+  lines.push(
+    `Passengers: ${f.passengers.value}`,
+    `Large suitcases: ${f.cases.value}`,
+    `Medium suitcases: ${f.medium.value}`,
+    `Small cases & bags: ${f.small.value}`,
+  );
   if (f.flight.value.trim()) lines.push(`Flight number: ${f.flight.value.trim().toUpperCase()}`);
   lines.push("", `Name: ${f.name.value.trim()}`);
   if (f.phone.value.trim()) lines.push(`Phone: ${f.phone.value.trim()}`);

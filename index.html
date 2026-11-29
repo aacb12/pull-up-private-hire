@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=6">
 
   <script type="application/ld+json">
   {
@@ -54,7 +54,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="logo" aria-label="Pull Up Private Hire home">
-        <img src="images/logo-header.png" alt="Pull Up Private Hire" width="537" height="120">
+        <img src="images/logo-badge-160.png" alt="" width="160" height="160">
+        <span class="logo-text" aria-hidden="true"><strong>Pull Up</strong><span>Private Hire</span></span>
       </a>
       <nav class="nav" id="nav">
         <a href="#prices">Prices</a>
@@ -133,6 +134,18 @@
             </label>
           </div>
           <div class="field-row">
+            <label>Medium suitcases
+              <select name="medium">
+                <option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option>
+              </select>
+            </label>
+            <label>Small cases &amp; bags
+              <select name="small">
+                <option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option>
+              </select>
+            </label>
+          </div>
+          <div class="field-row">
             <label>Your name<input name="name" required autocomplete="name"></label>
             <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
           </div>
@@ -179,7 +192,7 @@
           <p class="section-sub">One price for the whole car, not per person. All prices are one way.</p>
           <p class="price-note">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13Zm8 0h-1c1.2.8 2 2 2 3.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5Z"/></svg>
-            Fixed prices are based on a maximum of 4 passengers and journeys between 6am and 10pm.
+            <span>Fixed prices are based on a maximum of 4 passengers and journeys between 6am and 10pm. For more than 4 passengers or <span class="nowrap">out-of-hours</span> journeys, please <a href="#quote">request a quote</a>.</span>
           </p>
         </div>
         <div class="price-grid">
@@ -390,7 +403,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img class="footer-logo" src="images/logo-stacked.png" alt="Pull Up Private Hire" width="520" height="368" loading="lazy">
+        <img class="footer-logo" src="images/logo-badge-400.jpg" alt="Pull Up Private Hire" width="400" height="400" loading="lazy">
         <p>Pre-booked airport transfers and long-distance journeys from Glasgow.</p>
         <p class="footer-tagline">Pull Up. Sit back. Arrive.</p>
         <p class="footer-sister">Learning to drive? <a href="https://pullupdrivingschool.co.uk/" target="_blank" rel="noopener">Pull Up Driving School</a></p>
@@ -424,6 +437,6 @@
     <a href="#quote" class="mb-book">Quote</a>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
