@@ -4,22 +4,29 @@ One-page site for Pull Up Private Hire (airport transfers and long-distance jour
 
 Plain HTML/CSS/JS, no build step. Open `index.html` or run `python3 -m http.server` in this folder.
 
-Live at **https://aacb12.github.io/pull-up-private-hire/**
+Live at **https://pullupprivatehire.co.uk/**
 
 ## Hosting
 
 GitHub Pages serves the `main` branch of this public repo, so every push to `main` updates the live site within a minute or two. `.nojekyll` tells GitHub to serve the files as they are.
 
-The site lives in a subfolder (`/pull-up-private-hire/`), so all links are relative. `404.html` is the exception: GitHub serves it at any missing URL, so it uses `<base href="/pull-up-private-hire/">` to find the stylesheet and images.
+The `CNAME` file gives the site its domain, and the old address (https://aacb12.github.io/pull-up-private-hire/) redirects to it. GitHub serves `404.html` at any missing URL, so it uses `<base href="/">` to find the stylesheet and images.
 
 Browsers keep a copy of each file for up to 10 minutes. The pages load `styles.css?v=4` and `script.js?v=4`, so a returning visitor never mixes a new page with an old stylesheet. **When you change `styles.css` or `script.js`, raise the number** in `index.html`, `404.html` and `privacy/index.html`.
 
-### Adding a domain later
+### Domain
 
-1. Buy the domain, then in the repo go to **Settings → Pages → Custom domain** and enter it. Point its DNS at GitHub Pages as GitHub describes, then tick **Enforce HTTPS**.
-2. Replace `https://aacb12.github.io/pull-up-private-hire/` with the new address in `index.html` (canonical, og tags, structured data), `privacy/index.html`, `robots.txt` and `sitemap.xml`.
-3. In `404.html`, change `<base href="/pull-up-private-hire/">` to `<base href="/">`.
-4. Update the footer link on the driving school site.
+pullupprivatehire.co.uk was bought in November 2026 through eweball (TROL Ltd, on the 20i platform), the same place as pullupdrivingschool.co.uk. Its DNS is managed in the eweball control panel, with these records pointing it at GitHub Pages:
+
+| Name | Type | Value |
+|---|---|---|
+| `@` | A | `185.199.108.153` |
+| `@` | A | `185.199.109.153` |
+| `@` | A | `185.199.110.153` |
+| `@` | A | `185.199.111.153` |
+| `www` | CNAME | `aacb12.github.io` |
+
+GitHub redirects `www` to the main address and provides the HTTPS certificate (**Settings → Pages → Enforce HTTPS**). If the address ever changes, update `CNAME` and the URLs in `index.html` (canonical, og tags, structured data), `privacy/index.html`, `robots.txt` and `sitemap.xml`.
 
 ## How the quote form works
 
@@ -54,4 +61,4 @@ The site says "private hire", not "taxi". In Scotland a taxi (hackney carriage) 
 - **Promises on the page.** Confirm he's happy to offer each one: flight tracking, early and late pick-ups, help with bags, comfort stops on long trips. The FAQ answer on child seats says to ask.
 - **Business name.** The privacy policy names "Pull Up Private Hire" only. Add the limited company name and number if it trades through one (e.g. Pull Up Driving Ltd).
 - **Terms and conditions.** Not written yet. They need his cancellation, waiting time and payment policy.
-- **Domain.** See "Adding a domain later" above.
+- **Driving school site.** Its footer links to this site. Point the link at https://pullupprivatehire.co.uk/.
