@@ -12,7 +12,7 @@ GitHub Pages serves the `main` branch of this public repo, so every push to `mai
 
 The `CNAME` file gives the site its domain, and the old address (https://aacb12.github.io/pull-up-private-hire/) redirects to it. GitHub serves `404.html` at any missing URL, so it uses `<base href="/">` to find the stylesheet and images.
 
-Browsers keep a copy of each file for up to 10 minutes. The pages load `styles.css?v=6` and `script.js?v=5`, so a returning visitor never mixes a new page with an old stylesheet. **When you change `styles.css` or `script.js`, raise the number** in `index.html`, `404.html` and `privacy/index.html`.
+Browsers keep a copy of each file for up to 10 minutes. The pages load `styles.css?v=6` and `script.js?v=5`, so a returning visitor never mixes a new page with an old stylesheet. **When you change `styles.css` or `script.js`, raise the number** in `index.html`, `404.html` and `privacy/index.html`. The logo and share images have a `?v=` number too (now `?v=2`): raise it when you replace an image but keep its filename.
 
 ### Domain
 
@@ -42,7 +42,7 @@ This is his full list as of November 2026, in his order, and every price is one 
 
 ## Logo
 
-The logo is the round "Pull Up Private Hire" badge the owner supplied in November 2026, a 1254px square JPEG. `images/logo-badge-160.png` is the header version. Its black corners are see-through, but the plane that pokes out of the ring is kept. `images/logo-badge-400.jpg` is the footer version, which can stay a JPEG because the footer is pure black like the badge's corners. `images/og-image.jpg` is the 1200×630 preview picture shown when the link is shared: the badge on the dark background with the road strip. The favicon and app icon are still the PU mark shared with the driving school, because the badge is too detailed to read at icon size.
+The logo is the round "Pull Up Private Hire" badge the owner supplied in November 2026, a 1254px square JPEG. Its car originally had a "TAXI" roof sign; on the owner's request that now says "PULL UP", in Arial Black narrowed to fit. `images/logo-badge-160.png` is the header version. Its black corners are see-through, but the plane that pokes out of the ring is kept. `images/logo-badge-400.jpg` is the footer version, which can stay a JPEG because the footer is pure black like the badge's corners. `images/og-image.jpg` is the 1200×630 preview picture shown when the link is shared: the badge on the dark background with the road strip. The favicon and app icon are still the PU mark shared with the driving school, because the badge is too detailed to read at icon size.
 
 ## Checking layouts
 
