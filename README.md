@@ -36,7 +36,7 @@ The owner's car takes up to 4 passengers and 2 large suitcases. When a job doesn
 
 ## Prices
 
-The Fixed prices section (`#prices` in `index.html`) comes straight after the hero and is the only place destinations and prices are listed. The owner wanted prices near the top, so the hero has a "See our fixed prices" button. The page doesn't list "airports we cover" or show cards marked "Get a price", because he'll go to any airport. The note "Fixed prices are based on a maximum of 4 passengers", which he asked for, sits above the lists.
+The Fixed prices section (`#prices` in `index.html`) comes straight after the hero and is the only place destinations and prices are listed. The owner wanted prices near the top, so the hero has a "See our fixed prices" button. The page doesn't list "airports we cover" or show cards marked "Get a price", because he'll go to any airport. The note "Fixed prices are based on a maximum of 4 passengers and journeys between 6am and 10pm", which he asked for, sits above the lists.
 
 This is his full list as of November 2026, in his order, and every price is one way. The only London airport price is Heathrow's: he asked for the other London airports not to be mentioned. To change a price, edit its row in the list.
 
@@ -61,4 +61,3 @@ The site says "private hire", not "taxi". In Scotland a taxi (hackney carriage) 
 - **Promises on the page.** Confirm he's happy to offer each one: flight tracking, early and late pick-ups, help with bags, comfort stops on long trips. The FAQ answer on child seats says to ask.
 - **Business name.** The privacy policy names "Pull Up Private Hire" only. Add the limited company name and number if it trades through one (e.g. Pull Up Driving Ltd).
 - **Terms and conditions.** Not written yet. They need his cancellation, waiting time and payment policy.
-- **Driving school site.** Its footer links to this site. Point the link at https://pullupprivatehire.co.uk/.
