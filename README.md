@@ -25,14 +25,27 @@ pullupprivatehire.co.uk was bought in November 2026 through eweball (TROL Ltd, o
 | `@` | A | `185.199.110.153` |
 | `@` | A | `185.199.111.153` |
 | `www` | CNAME | `aacb12.github.io` |
+| `@` | TXT | `google-site-verification=…` (Google Search Console, see below) |
 
 GitHub redirects `www` to the main address and provides the HTTPS certificate (**Settings → Pages → Enforce HTTPS**). If the address ever changes, update `CNAME` and the URLs in `index.html` (canonical, og tags, structured data), `privacy/index.html`, `robots.txt` and `sitemap.xml`.
+
+### Google
+
+The domain is verified in Google Search Console (December 2026) with the TXT record above. **Don't delete it**: Google keeps checking it. The sitemap was submitted as the full address, `https://pullupprivatehire.co.uk/sitemap.xml`, because a whole-domain property won't accept just `sitemap.xml`.
+
+So that a search for the business name lands on the home page:
+
+- The home page title starts with "Pull Up Private Hire".
+- `index.html` has a small `WebSite` block of structured data that tells Google the site's name. Without it, results show the bare address.
+- The privacy page has `noindex` and isn't in `sitemap.xml`. When it was in Google, it came up above the home page for "pull up private hire". It's still linked from the site for anyone who needs it.
+
+Google's AI answers and the business panel beside results come mostly from a Google Business Profile, which the owner sets up himself at business.google.com.
 
 ## How the quote form works
 
 There's no backend. The quote form in the hero builds a message with the journey details (pick-up, drop-off, date, time, return, passengers, large and medium suitcases, small cases and bags, phone, flight number) and opens WhatsApp with it ready to send. "Or send by email instead" does the same with an email. Each row in the fixed price list fills in the drop-off and jumps to the form.
 
-The owner's car takes up to 4 passengers and 2 large suitcases. When a job doesn't fit, he passes it to drivers he knows with bigger vehicles. So the form lets people choose up to "9 or more" passengers and "7 or more" of each luggage size. On purpose, the page doesn't say whose car it will be, how big his car is, or that the business has one car. (There's no "Your car" section for the same reason.) It only says the fixed prices are for up to 4 passengers.
+The form lets people choose up to "9 or more" passengers and "7 or more" of each luggage size, so they can say exactly what they're bringing and get a quote that fits. The page only says the fixed prices are for up to 4 passengers. It deliberately says nothing about the vehicles (an earlier "Your car" section was removed on purpose), so check with the owner before adding anything about them.
 
 ## Prices
 
