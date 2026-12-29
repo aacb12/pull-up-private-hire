@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pull Up Private Hire | Airport Transfers &amp; Long-Distance Journeys from Glasgow</title>
-  <meta name="description" content="Pre-booked airport transfers and long-distance journeys from Glasgow, to any airport and anywhere in the UK. Fixed prices, flights tracked.">
+  <title>Pull Up Private Hire | Glasgow Airport Transfers &amp; Long-Distance Journeys</title>
+  <meta name="description" content="Looking for an airport taxi in Glasgow? Pre-booked private hire to Glasgow Airport, Edinburgh Airport and anywhere in the UK. Fixed prices, flights tracked.">
   <!-- The site's address. If it ever changes, change it here, in CNAME, robots.txt, sitemap.xml and privacy/ (see README). -->
   <link rel="canonical" href="https://pullupprivatehire.co.uk/">
   <meta name="theme-color" content="#0a0a0b">
 
-  <meta property="og:title" content="Pull Up Private Hire | Airport Transfers &amp; Long-Distance Journeys from Glasgow">
+  <meta property="og:title" content="Pull Up Private Hire | Glasgow Airport Transfers &amp; Long-Distance Journeys">
   <meta property="og:description" content="Pre-booked airport transfers and long-distance journeys from Glasgow. One fixed price agreed before you travel.">
   <meta property="og:url" content="https://pullupprivatehire.co.uk/">
   <meta property="og:image" content="https://pullupprivatehire.co.uk/images/og-image.jpg?v=2">
@@ -27,23 +27,84 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "TaxiService",
-    "name": "Pull Up Private Hire",
-    "url": "https://pullupprivatehire.co.uk/",
-    "image": "https://pullupprivatehire.co.uk/images/og-image.jpg?v=2",
-    "description": "Pre-booked airport transfers and long-distance journeys from Glasgow.",
-    "areaServed": [
-      { "@type": "City", "name": "Glasgow" },
-      { "@type": "Country", "name": "United Kingdom" }
-    ],
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "Pull Up Private Hire",
-      "url": "https://pullupprivatehire.co.uk/",
-      "telephone": "+447741405694",
-      "email": "puotl@outlook.com",
-      "address": { "@type": "PostalAddress", "addressLocality": "Glasgow", "addressCountry": "GB" }
-    }
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://pullupprivatehire.co.uk/#business",
+        "name": "Pull Up Private Hire",
+        "url": "https://pullupprivatehire.co.uk/",
+        "logo": "https://pullupprivatehire.co.uk/images/logo-badge-400.jpg?v=2",
+        "image": "https://pullupprivatehire.co.uk/images/og-image.jpg?v=2",
+        "description": "Pre-booked private hire for airport transfers and long-distance journeys from Glasgow.",
+        "telephone": "+447741405694",
+        "email": "puotl@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Glasgow",
+          "addressCountry": "GB"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Glasgow"
+          },
+          {
+            "@type": "Place",
+            "name": "East Kilbride"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          }
+        ]
+      },
+      {
+        "@type": "TaxiService",
+        "name": "Airport transfers",
+        "description": "Pre-booked private hire to and from Glasgow Airport, Edinburgh Airport and any other airport.",
+        "url": "https://pullupprivatehire.co.uk/#prices",
+        "provider": {
+          "@id": "https://pullupprivatehire.co.uk/#business"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Glasgow"
+          },
+          {
+            "@type": "Place",
+            "name": "East Kilbride"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          }
+        ]
+      },
+      {
+        "@type": "TaxiService",
+        "name": "Long-distance journeys",
+        "description": "Pre-booked, door-to-door private hire from Glasgow to anywhere in the UK.",
+        "url": "https://pullupprivatehire.co.uk/#prices",
+        "provider": {
+          "@id": "https://pullupprivatehire.co.uk/#business"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Glasgow"
+          },
+          {
+            "@type": "Place",
+            "name": "East Kilbride"
+          },
+          {
+            "@type": "Country",
+            "name": "United Kingdom"
+          }
+        ]
+      }
+    ]
   }
   </script>
   <!-- Tells Google the site's name, so results show "Pull Up Private Hire" rather than the bare address. -->
@@ -93,7 +154,7 @@
         <div class="hero-copy">
           <p class="eyebrow">Pull Up. Sit back. Arrive.</p>
           <h1>Airport transfers &amp; long-distance journeys from <span class="hl">Glasgow</span>.</h1>
-          <p class="lead">Pre-booked private hire to any airport and anywhere in the UK. One fixed price agreed before you travel, a clean, comfortable car, and a driver who’s there when you need them.</p>
+          <p class="lead">Pre-booked private hire to Glasgow Airport, Edinburgh Airport or any other airport, and anywhere in the UK. One fixed price agreed before you travel, a clean, comfortable car, and a driver who’s there when you need them.</p>
           <ul class="trust">
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 16.2-3.5-3.5L4 14.1l5 5 11-11-1.4-1.4z"/></svg>Fixed price, no meter</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 16.2-3.5-3.5L4 14.1l5 5 11-11-1.4-1.4z"/></svg>Flights tracked</li>
